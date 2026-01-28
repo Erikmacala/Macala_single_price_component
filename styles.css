@@ -1,0 +1,121 @@
+:root {
+    --Teal500: hsl(179, 58%, 32%);
+    --Green400:hsl(71, 73%, 54%);
+    --Teal100:hsl(204, 43%, 93%);
+    --Gray500: hsl(0, 0%, 74%);
+}
+
+body{
+    background-color: #bdbdbd;
+    font-family: "Karla", serif;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.box{
+    justify-content: center;
+    width: 30%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 12.5%;
+    border-radius: 10px;
+
+}
+
+.upper-box{
+    background-color: var(--Teal100);
+    justify-content: center;
+    text-align: left;
+    margin: 0;
+    padding: 25px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.upper-box p{
+    color: var(--Gray500);
+    margin: 0;
+}
+
+h1{
+    color: var(--Teal500);
+    margin: 0;
+    font-size: 30px;
+}
+
+.upper-box h2{
+    color: var(--Green400);
+    font-size: 20px;
+}
+
+.down-left-box{
+    background-color: #2BB3B1;
+    margin: 0;
+    width: 50%;
+    color: white;
+    padding: 25px;
+    border-bottom-left-radius: 10px;
+}
+
+.down-right-box{
+    background-color: #4ABEBD;
+    margin: 0;
+    width: 50%;
+    padding: 25px;
+    color: white;
+    border-bottom-right-radius: 10px;
+
+}
+
+.down-box{
+    display: flex;
+}
+
+.down-left-box h2{
+    font-size: 20px;
+}
+
+.price{
+    display: flex;
+    gap: 8px;
+}
+
+.dollar{
+    font-size: 34px;
+}
+
+.price p{
+    color: #d6d6d6;
+    margin-top: 10px;
+}
+
+.btn{
+    width: 90%;
+    padding: 12px;
+    background: var(--Green400);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2)
+
+}
+
+.down-right-box h2{
+    font-size: 20px;
+}
+
+.down-right-box p{
+    margin: 5px;
+    color:#e1e1e1;
+}
+
+.down-left-box p{
+    margin-top: 8px;
+}
